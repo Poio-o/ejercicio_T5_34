@@ -8,27 +8,31 @@ public class App {
         int multiplicadorImpares = 1;
         while (num1 != 0 || num2 != 0) {
 
-            int digito = num2 % 10;
-            if (digito % 2 == 0) {
-                pares = pares + digito * multiplicadorPares;
-                multiplicadorPares *= 10;
+            if (num2 != 0) {
+                int digito = num2 % 10;
+                if (digito % 2 == 0) {
+                    pares = pares + digito * multiplicadorPares;
+                    multiplicadorPares *= 10;
 
-            } else {
-                impares = impares + digito * multiplicadorImpares;
-                multiplicadorImpares *= 10;
+                } else {
+                    impares = impares + digito * multiplicadorImpares;
+                    multiplicadorImpares *= 10;
+                }
+                num2 /= 10;
             }
-            num2 /= 10;
 
-            digito = num1 % 10;
-            if (digito % 2 == 0) {
-                pares = pares + digito * multiplicadorPares;
-                multiplicadorPares *= 10;
+            if (num1 != 0) {
+                int digito = num1 % 10;
+                if (digito % 2 == 0) {
+                    pares = pares + digito * multiplicadorPares;
+                    multiplicadorPares *= 10;
 
-            } else {
-                impares = impares + digito * multiplicadorImpares;
-                multiplicadorImpares *= 10;
+                } else {
+                    impares = impares + digito * multiplicadorImpares;
+                    multiplicadorImpares *= 10;
+                }
+                num1 /= 10;
             }
-            num1 /= 10;
 
         }
 
